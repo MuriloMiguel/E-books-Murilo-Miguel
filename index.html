@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aprenda Qualquer Coisa - Murilo Miguel</title>
+    <meta name="description" content="Descubra o método prático para dominar qualquer habilidade, superar bloqueios e transformar sua forma de aprender.">
+    
+    <!-- Fonte Google: Inter (Clean e Moderna) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+    <style>
+        /* Variáveis de Cores e Layout */
+        :root {
+            --primary-color: #007BFF; /* Azul similar ao do eBook */
+            --primary-hover: #0056b3;
+            --text-dark: #1F2937;
+            --text-light: #4B5563;
+            --bg-light: #F9FAFB;
+            --white: #FFFFFF;
+            --max-width: 900px;
+        }
+
+        /* Reset Básico */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        /* Botão de Compra */
+        .btn {
+            display: inline-block;
+            background-color: var(--primary-color);
+            color: var(--white);
+            padding: 16px 32px;
+            font-size: 1.125rem;
+            font-weight: 600;
+            border-radius: 8px;
+            text-align: center;
+            transition: background-color 0.3s ease, transform 0.2s ease;
+            box-shadow: 0 4px 6px -1px rgba(0, 123, 255, 0.2);
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background-color: var(--primary-hover);
+            transform: translateY(-2px);
+        }
+
+        /* Seção Hero (Topo) */
+        .hero {
+            background-color: var(--white);
+            padding: 80px 20px;
+            text-align: center;
+            border-bottom: 1px solid #E5E7EB;
+        }
+
+        .hero-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .tagline {
+            color: var(--primary-color);
+            font-weight: 600;
+            font-size: 0.875rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 16px;
+            display: block;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            font-weight: 800;
+            margin-bottom: 24px;
+            line-height: 1.2;
+            color: #111827;
+        }
+
+        .hero p {
+            font-size: 1.25rem;
+            color: var(--text-light);
+            margin-bottom: 40px;
+        }
+
+        /* Seção: O que você vai aprender (Features) */
+        .features {
+            padding: 80px 20px;
+            max-width: var(--max-width);
+            margin: 0 auto;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2rem;
+            font-weight: 800;
+            margin-bottom: 48px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 32px;
+        }
+
+        .card {
+            background: var(--white);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+            border: 1px solid #E5E7EB;
+        }
+
+        .card h3 {
+            font-size: 1.25rem;
+            color: var(--primary-color);
+            margin-bottom: 12px;
+        }
+
+        .card p {
+            color: var(--text-light);
+            font-size: 0.95rem;
+        }
+
+        /* Seção Sobre o Autor / Conteúdo do Livro */
+        .about {
+            background-color: var(--white);
+            padding: 80px 20px;
+            border-top: 1px solid #E5E7EB;
+            border-bottom: 1px solid #E5E7EB;
+        }
+
+        .about-content {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: left;
+        }
+
+        .about-content h2 {
+            font-size: 2rem;
+            margin-bottom: 24px;
+        }
+
+        .about-content p {
+            margin-bottom: 16px;
+            font-size: 1.1rem;
+            color: var(--text-light);
+        }
+
+        .highlight-quote {
+            border-left: 4px solid var(--primary-color);
+            padding-left: 24px;
+            margin: 32px 0;
+            font-style: italic;
+            font-size: 1.2rem;
+            color: var(--text-dark);
+        }
+
+        /* CTA Final */
+        .cta-bottom {
+            padding: 100px 20px;
+            text-align: center;
+            background-color: var(--bg-light);
+        }
+
+        .cta-bottom h2 {
+            font-size: 2.5rem;
+            margin-bottom: 24px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--white);
+            padding: 32px 20px;
+            text-align: center;
+            border-top: 1px solid #E5E7EB;
+            color: var(--text-light);
+            font-size: 0.875rem;
+        }
+
+        /* Responsividade */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.25rem; }
+            .hero p { font-size: 1.1rem; }
+            .cta-bottom h2 { font-size: 2rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-container">
+            <span class="tagline">E-book Oficial</span>
+            <h1>Aprenda Qualquer Coisa</h1>
+            <p>Descubra o método definitivo para dominar qualquer habilidade, superar a procrastinação e transformar a sua forma de aprender — mesmo que você ache que não tem o "dom".</p>
+            <!-- Link da Kiwify adicionado aqui -->
+            <a href="https://pay.kiwify.com.br/H7DsvI6" target="_blank" rel="noopener noreferrer" class="btn">Quero Ter Acesso ao E-book</a>
+            <p style="font-size: 0.875rem; margin-top: 16px; color: #6B7280;">Compra 100% segura. Acesso imediato.</p>
+        </div>
+    </header>
+
+    <!-- Sobre o Material -->
+    <section class="about">
+        <div class="about-content">
+            <h2>A grande moeda de troca hoje é o que você sabe.</h2>
+            <p>Todos os dias novas tecnologias surgem. O mercado muda, o mundo acelera e, se você não tem a capacidade de aprender rápido e de forma multidisciplinar, você fica para trás.</p>
+            <p>Neste material, <strong>Murilo Miguel</strong> (criador de conteúdo com milhões de visualizações em Química, Física e Astronomia) revela como construiu sua carreira de forma autodidata.</p>
+            
+            <div class="highlight-quote">
+                "Não vou ensinar assuntos específicos, como Química ou Física, mas sim apresentar um método que permita aprender o que quiser, de maneira eficiente e em pouco tempo."
+            </div>
+        </div>
+    </section>
+
+    <!-- O que você vai encontrar (Features) -->
+    <section class="features">
+        <h2 class="section-title">O que você vai descobrir no livro:</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Memorização vs Entendimento</h3>
+                <p>Entenda por que apenas decorar fórmulas é inútil no mundo real e aprenda o passo a passo para alcançar o verdadeiro entendimento de um assunto.</p>
+            </div>
+            <div class="card">
+                <h3>Quebra de Mitos</h3>
+                <p>Inteligência é dom? Só jovens aprendem rápido? Erros são fracassos? Descubra como a ciência derruba as maiores mentiras sobre a sua mente.</p>
+            </div>
+            <div class="card">
+                <h3>Superação de Barreiras</h3>
+                <p>Técnicas práticas para destruir a procrastinação (a regra dos 5 minutos), combater a falta de foco, a sobrecarga de informações e o medo de falhar.</p>
+            </div>
+            <div class="card">
+                <h3>Como Funciona sua Memória</h3>
+                <p>Aprenda a hackear seu cérebro usando a memória de curto, longo prazo e procedural. Saiba como e quando usar repetição espaçada e flashcards.</p>
+            </div>
+            <div class="card">
+                <h3>A Falha do Sistema</h3>
+                <p>O sistema educacional tradicional foi feito para um mundo que não existe mais. Veja como se libertar do "modelo padronizado" e da obsessão por notas.</p>
+            </div>
+            <div class="card">
+                <h3>Passo a Passo Prático</h3>
+                <p>Um mapa exato (em 10 passos) para aprender qualquer coisa do zero, com exemplos de como aplicar em Física, Idiomas, Culinária ou Música.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bottom CTA -->
+    <section class="cta-bottom">
+        <h2>Pronto para destravar sua mente?</h2>
+        <p style="color: var(--text-light); margin-bottom: 32px; font-size: 1.125rem;">Transforme o aprendizado em algo natural e acessível.<br>Porque, sim, aprender é para todos. E isso inclui você.</p>
+        <a href="https://pay.kiwify.com.br/H7DsvI6" target="_blank" rel="noopener noreferrer" class="btn">Garantir Meu E-book Agora</a>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Murilo Miguel. Todos os direitos reservados.</p>
+    </footer>
+
+    <!-- Script Simples para Analytics ou Comportamento Futuro (Opcional) -->
+    <script>
+        // Opcional: Adiciona um smooth scroll suave se futuramente adicionar links âncora
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
